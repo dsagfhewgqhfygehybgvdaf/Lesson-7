@@ -8,13 +8,13 @@ else:
 ascii= ord(a)
 print("The Character is", a)
 print("The ASCII value is", ascii)
-if ascii >= 65 and ascii <= 90:r
-    print("Uppercase Letter")
-elif ascii >= 97 and ascii <= 122:
-    print("Lowercase Letter")
-elif ascii >= 48 and ascii <= 57:
-    print("Digit")
-elif ascii == 32:
+if ascii>=65 and ascii<=90:
+    print("Uppercase")
+elif ascii>=97 and ascii<=122:
+    print("Lowercase")
+elif ascii>=48 and ascii<=57:
+    print("Number")
+elif ascii==32:
     print("Space")
 else:
     print("Symbol")
